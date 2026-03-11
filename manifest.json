@@ -1,0 +1,1565 @@
+{
+  "meta": {
+    "generated_at": "2026-03-11T05:48:24.414007+00:00",
+    "owner": "404wally",
+    "repo": "404-w-library"
+  },
+  "summary": {
+    "skills": 227,
+    "agents": 17,
+    "mcps": 4,
+    "cli_tools": 11,
+    "total": 259
+  },
+  "skills": [
+    {
+      "id": "ab-test-setup",
+      "name": "A/B Test Setup",
+      "description": "---",
+      "path": ".claude/skills/ab-test-setup/SKILL.md"
+    },
+    {
+      "id": "accounting-specialist",
+      "name": "Accounting Specialist",
+      "description": "---",
+      "path": ".claude/skills/accounting-specialist/SKILL.md"
+    },
+    {
+      "id": "advisory-board",
+      "name": "Advisory Board Simulator",
+      "description": "---",
+      "path": ".claude/skills/advisory-board/SKILL.md"
+    },
+    {
+      "id": "analytics-tracking",
+      "name": "Analytics Tracking",
+      "description": "---",
+      "path": ".claude/skills/analytics-tracking/SKILL.md"
+    },
+    {
+      "id": "artifacts-builder",
+      "name": "Artifacts Builder",
+      "description": "---",
+      "path": ".claude/skills/artifacts-builder/SKILL.md"
+    },
+    {
+      "id": "ascii-one",
+      "name": "ASCII-ONE",
+      "description": "---",
+      "path": ".claude/skills/ascii-one/SKILL.md"
+    },
+    {
+      "id": "automaton",
+      "name": "Automaton",
+      "description": "---",
+      "path": ".claude/skills/automaton/SKILL.md"
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint \u2014 Idea Crystallization Pipeline",
+      "description": "Part of the full pipeline: **Capture \u2192 Loom \u2192 Blueprint \u2192 Greenlight \u2192 Execution*",
+      "path": ".claude/skills/blueprint/SKILL.md"
+    },
+    {
+      "id": "brand-brief-packager",
+      "name": "Brand Brief Packager",
+      "description": "---",
+      "path": ".claude/skills/brand-brief-packager/SKILL.md"
+    },
+    {
+      "id": "brand-guidelines",
+      "name": "Anthropic Brand Styling",
+      "description": "---",
+      "path": ".claude/skills/brand-guidelines/SKILL.md"
+    },
+    {
+      "id": "brand-kit-creator",
+      "name": "Brand Kit Creator",
+      "description": "\"Based on M\u00fcller-Brockmann's grid systems, I recommend a 12-column layout because [reasoning]. Vignelli's Canon also emphasizes [principle], which supports using [specific choice].\"",
+      "path": ".claude/skills/brand-kit-creator/SKILL.md"
+    },
+    {
+      "id": "brand-session-to-brief",
+      "name": "Brand Session to Brief \u2014 Case Study Packager",
+      "description": "---",
+      "path": ".claude/skills/brand-session-to-brief/SKILL.md"
+    },
+    {
+      "id": "build-log-collector",
+      "name": "Build Log Collector \u2014 Post-Wave Cleanup and Summary",
+      "description": "Surfaced from the observation that BUILD-STATUS-*.md files piled up with no dedicated close-the-loop step. This is that step.",
+      "path": ".claude/skills/build-log-collector/SKILL.md"
+    },
+    {
+      "id": "bulletproof",
+      "name": "Bulletproof \u2014 Plan Hardening Pipeline",
+      "description": "*Philosophy:** A plan that hasn't been probed will break in production. Find the breaks before the build.",
+      "path": ".claude/skills/bulletproof/SKILL.md"
+    },
+    {
+      "id": "c-suite",
+      "name": "C-Suite Simulator",
+      "description": "---",
+      "path": ".claude/skills/c-suite/SKILL.md"
+    },
+    {
+      "id": "canon-keeper",
+      "name": "Canon Keeper",
+      "description": "---",
+      "path": ".claude/skills/canon-keeper/SKILL.md"
+    },
+    {
+      "id": "canvas-design",
+      "name": "Canvas Design",
+      "description": "---",
+      "path": ".claude/skills/canvas-design/SKILL.md"
+    },
+    {
+      "id": "capture",
+      "name": "Session Capture",
+      "description": "---",
+      "path": ".claude/skills/capture/SKILL.md"
+    },
+    {
+      "id": "case-study",
+      "name": "Case Study Manager",
+      "description": "---",
+      "path": ".claude/skills/case-study/SKILL.md"
+    },
+    {
+      "id": "cd-brief",
+      "name": "Creative Brief Generator",
+      "description": "\"[Quote from typography master]\" - [Source from RAG]",
+      "path": ".claude/skills/cd-brief/SKILL.md"
+    },
+    {
+      "id": "cd-color",
+      "name": "Color Palette Development",
+      "description": "\"Color is life; for a world without colors appears to us as dead.\" - Johannes Itten",
+      "path": ".claude/skills/cd-color/SKILL.md"
+    },
+    {
+      "id": "cd-critique",
+      "name": "Design Critique",
+      "description": "\"The goal isn't to live forever, the goal is to create something that will.\" - Virgil Abloh",
+      "path": ".claude/skills/cd-critique/SKILL.md"
+    },
+    {
+      "id": "cd-typography",
+      "name": "Typography Recommendations",
+      "description": "\"Typography exists to honor content.\" - Robert Bringhurst",
+      "path": ".claude/skills/cd-typography/SKILL.md"
+    },
+    {
+      "id": "changelog-generator",
+      "name": "Changelog Generator",
+      "description": "---",
+      "path": ".claude/skills/changelog-generator/SKILL.md"
+    },
+    {
+      "id": "claim-scout",
+      "name": "Claim Scout",
+      "description": "---",
+      "path": ".claude/skills/claim-scout/SKILL.md"
+    },
+    {
+      "id": "claude-md-audit",
+      "name": "CLAUDE.md Audit & Clean",
+      "description": "*Remove *redundant* content. Strengthen non-obvious constraints. Don't strip \u2014 optimize.*",
+      "path": ".claude/skills/claude-md-audit/SKILL.md"
+    },
+    {
+      "id": "client-arc",
+      "name": "client-arc \u2014 The Agency Close School",
+      "description": "\"A technique strikes once. A School wins the whole engagement.\"",
+      "path": ".claude/skills/client-arc/SKILL.md"
+    },
+    {
+      "id": "client-assistant",
+      "name": "Client Assistant Setup",
+      "description": "---",
+      "path": ".claude/skills/client-assistant/SKILL.md"
+    },
+    {
+      "id": "cluster",
+      "name": "cluster \u2014 Alias for RoboCluster",
+      "description": "---",
+      "path": ".claude/skills/cluster/SKILL.md"
+    },
+    {
+      "id": "competitive-intel",
+      "name": "Competitive Intelligence Pipeline",
+      "description": "---",
+      "path": ".claude/skills/competitive-intel/SKILL.md"
+    },
+    {
+      "id": "competitor-alternatives",
+      "name": "Competitor & Alternative Pages",
+      "description": "---",
+      "path": ".claude/skills/competitor-alternatives/SKILL.md"
+    },
+    {
+      "id": "competitor-playbook",
+      "name": "Competitor Playbook",
+      "description": "---",
+      "path": ".claude/skills/competitor-playbook/SKILL.md"
+    },
+    {
+      "id": "content-fuel",
+      "name": "Content Fuel",
+      "description": "---",
+      "path": ".claude/skills/content-fuel/SKILL.md"
+    },
+    {
+      "id": "content-research-writer",
+      "name": "Content Research Writer",
+      "description": "---",
+      "path": ".claude/skills/content-research-writer/SKILL.md"
+    },
+    {
+      "id": "content-strategy",
+      "name": "Content Strategy",
+      "description": "---",
+      "path": ".claude/skills/content-strategy/SKILL.md"
+    },
+    {
+      "id": "continuous-learning-v2",
+      "name": "Continuous Learning v2 - Instinct-Based Architecture",
+      "description": "\"v1 relied on skills to observe. Skills are probabilistic\u2014they fire ~50-80% of the time based on Claude's judgment.\"",
+      "path": ".claude/skills/continuous-learning-v2/SKILL.md"
+    },
+    {
+      "id": "copy-editing",
+      "name": "Copy Editing",
+      "description": "---",
+      "path": ".claude/skills/copy-editing/SKILL.md"
+    },
+    {
+      "id": "copywriting",
+      "name": "Copywriting",
+      "description": "---",
+      "path": ".claude/skills/copywriting/SKILL.md"
+    },
+    {
+      "id": "counselors",
+      "name": "Counselors \u2014 Multi-Agent Review Skill",
+      "description": "*Note:** This is a reference skill template. Your agent system may use a different skill/command format. Adapt the structure and frontmatter below to match your system's conventions \u2014 the workflow and",
+      "path": ".claude/skills/counselors/SKILL.md"
+    },
+    {
+      "id": "creative-director",
+      "name": "Creative Director",
+      "description": "---",
+      "path": ".claude/skills/creative-director/SKILL.md"
+    },
+    {
+      "id": "cro-form",
+      "name": "Form CRO",
+      "description": "---",
+      "path": ".claude/skills/cro-form/SKILL.md"
+    },
+    {
+      "id": "cro-onboarding",
+      "name": "Onboarding CRO",
+      "description": "---",
+      "path": ".claude/skills/cro-onboarding/SKILL.md"
+    },
+    {
+      "id": "cro-page",
+      "name": "Page Conversion Rate Optimization (CRO)",
+      "description": "---",
+      "path": ".claude/skills/cro-page/SKILL.md"
+    },
+    {
+      "id": "cro-paywall",
+      "name": "Paywall and Upgrade Screen CRO",
+      "description": "---",
+      "path": ".claude/skills/cro-paywall/SKILL.md"
+    },
+    {
+      "id": "cro-pitch",
+      "name": "CRO Pitch Pipeline",
+      "description": "---",
+      "path": ".claude/skills/cro-pitch/SKILL.md"
+    },
+    {
+      "id": "cro-popup",
+      "name": "Popup CRO",
+      "description": "---",
+      "path": ".claude/skills/cro-popup/SKILL.md"
+    },
+    {
+      "id": "cro-signup",
+      "name": "Signup Flow CRO",
+      "description": "---",
+      "path": ".claude/skills/cro-signup/SKILL.md"
+    },
+    {
+      "id": "cross-session-brief",
+      "name": "Cross-Session Brief",
+      "description": "Written by the [Project A] session ([date]) for the [Project B] session to pick up.",
+      "path": ".claude/skills/cross-session-brief/SKILL.md"
+    },
+    {
+      "id": "data-packager",
+      "name": "Data Packager",
+      "description": "---",
+      "path": ".claude/skills/data-packager/SKILL.md"
+    },
+    {
+      "id": "data-sanitizer",
+      "name": "Data Sanitizer \u2014 Remove PII Before Sending to Cloud AI",
+      "description": "---",
+      "path": ".claude/skills/data-sanitizer/SKILL.md"
+    },
+    {
+      "id": "deal-score",
+      "name": "Deal Score",
+      "description": "---",
+      "path": ".claude/skills/deal-score/SKILL.md"
+    },
+    {
+      "id": "developer-growth-analysis",
+      "name": "Developer Growth Analysis",
+      "description": "---",
+      "path": ".claude/skills/developer-growth-analysis/SKILL.md"
+    },
+    {
+      "id": "directory-builder",
+      "name": "Directory Builder Pipeline",
+      "description": "---",
+      "path": ".claude/skills/directory-builder/SKILL.md"
+    },
+    {
+      "id": "directory-site-builder",
+      "name": "Directory Site Builder",
+      "description": "---",
+      "path": ".claude/skills/directory-site-builder/SKILL.md"
+    },
+    {
+      "id": "dispatch",
+      "name": "build-ping",
+      "description": "Standardized build update formatter for the Robo Suite builds Slack channel. Every agent, every session, every build uses this \u2014 so concurrent builds are always distinguishable at a glance.",
+      "path": ".claude/skills/dispatch/SKILL.md"
+    },
+    {
+      "id": "distill",
+      "name": "Distill",
+      "description": "---",
+      "path": ".claude/skills/distill/SKILL.md"
+    },
+    {
+      "id": "distill-pipeline",
+      "name": "Distill Pipeline",
+      "description": "---",
+      "path": ".claude/skills/distill-pipeline/SKILL.md"
+    },
+    {
+      "id": "doc-factory",
+      "name": "Doc Factory \u2014 Parallel Documentation Generator",
+      "description": "Discovered when 8 agents were spawned simultaneously across 19 skill domains. Each read SKILL.md source files and wrote structured domain READMEs. All independent. Zero collisions. That pattern is now",
+      "path": ".claude/skills/doc-factory/SKILL.md"
+    },
+    {
+      "id": "domain-name-brainstormer",
+      "name": "Domain Name Brainstormer",
+      "description": "---",
+      "path": ".claude/skills/domain-name-brainstormer/SKILL.md"
+    },
+    {
+      "id": "dossier",
+      "name": "dossier",
+      "description": "---",
+      "path": ".claude/skills/dossier/SKILL.md"
+    },
+    {
+      "id": "dual-audience-comms",
+      "name": "Dual-Audience Communication System",
+      "description": "---",
+      "path": ".claude/skills/dual-audience-comms/SKILL.md"
+    },
+    {
+      "id": "email-sequence",
+      "name": "Email Sequence Design",
+      "description": "---",
+      "path": ".claude/skills/email-sequence/SKILL.md"
+    },
+    {
+      "id": "eval-harness",
+      "name": "Eval Harness Skill",
+      "description": "---",
+      "path": ".claude/skills/eval-harness/SKILL.md"
+    },
+    {
+      "id": "field-marshal",
+      "name": "Field Marshal",
+      "description": "\"The Field Marshal doesn't micromanage. It commands the whole operation from the field \u2014 so you can step away.\"",
+      "path": ".claude/skills/field-marshal/SKILL.md"
+    },
+    {
+      "id": "file-organizer",
+      "name": "File Organizer",
+      "description": "---",
+      "path": ".claude/skills/file-organizer/SKILL.md"
+    },
+    {
+      "id": "flight-deck",
+      "name": "Flight Deck",
+      "description": "---",
+      "path": ".claude/skills/flight-deck/SKILL.md"
+    },
+    {
+      "id": "folder-cleanup",
+      "name": "Folder Cleanup",
+      "description": "---",
+      "path": ".claude/skills/folder-cleanup/SKILL.md"
+    },
+    {
+      "id": "form-cro",
+      "name": "Form CRO",
+      "description": "---",
+      "path": ".claude/skills/form-cro/SKILL.md"
+    },
+    {
+      "id": "free-tool-builder",
+      "name": "Free Tool Builder",
+      "description": "---",
+      "path": ".claude/skills/free-tool-builder/SKILL.md"
+    },
+    {
+      "id": "free-tool-strategy",
+      "name": "Free Tool Strategy (Engineering as Marketing)",
+      "description": "---",
+      "path": ".claude/skills/free-tool-strategy/SKILL.md"
+    },
+    {
+      "id": "github-cli",
+      "name": "GitHub CLI Operations",
+      "description": "---",
+      "path": ".claude/skills/github-cli/SKILL.md"
+    },
+    {
+      "id": "github-org-migration",
+      "name": "github-org-migration",
+      "description": "---",
+      "path": ".claude/skills/github-org-migration/SKILL.md"
+    },
+    {
+      "id": "github-share-check",
+      "name": "github-share-check \u2014 Pre-GitHub Distribution Sanitizer",
+      "description": "Scan any Claude Code skill or toolkit repo for personal config, fix it, add setup wizards where needed, and get it ready to share with your team or publish publicly.",
+      "path": ".claude/skills/github-share-check/SKILL.md"
+    },
+    {
+      "id": "glean",
+      "name": "Glean",
+      "description": "---",
+      "path": ".claude/skills/glean/SKILL.md"
+    },
+    {
+      "id": "greenlight",
+      "name": "Greenlight \u2014 Approval Gate & Execution Router",
+      "description": "Renamed from `/doff` (2026-02-26). The gate between \"build-ready\" and \"building.\"",
+      "path": ".claude/skills/greenlight/SKILL.md"
+    },
+    {
+      "id": "hail",
+      "name": "Hail \u2014 Voice Notification System",
+      "description": "---",
+      "path": ".claude/skills/hail/SKILL.md"
+    },
+    {
+      "id": "image-editor-specialist",
+      "name": "Image Editor Specialist \u2014 Kie.ai",
+      "description": "---",
+      "path": ".claude/skills/image-editor-specialist/SKILL.md"
+    },
+    {
+      "id": "image-enhancer",
+      "name": "Image Enhancer",
+      "description": "---",
+      "path": ".claude/skills/image-enhancer/SKILL.md"
+    },
+    {
+      "id": "image-generation-specialist",
+      "name": "Image Generation Specialist",
+      "description": "---",
+      "path": ".claude/skills/image-generation-specialist/SKILL.md"
+    },
+    {
+      "id": "imagen-prompting-mastery",
+      "name": "Imagen Prompting Mastery",
+      "description": "---",
+      "path": ".claude/skills/imagen-prompting-mastery/SKILL.md"
+    },
+    {
+      "id": "internal-comms",
+      "name": "internal-comms",
+      "description": "---",
+      "path": ".claude/skills/internal-comms/SKILL.md"
+    },
+    {
+      "id": "investor-council",
+      "name": "Investor Council Simulator",
+      "description": "---",
+      "path": ".claude/skills/investor-council/SKILL.md"
+    },
+    {
+      "id": "investor-deal-score",
+      "name": "Investor Deal Score",
+      "description": "---",
+      "path": ".claude/skills/investor-deal-score/SKILL.md"
+    },
+    {
+      "id": "iron-ledger",
+      "name": "The Iron Ledger \u2014 Grand Census of Temple Capabilities",
+      "description": "\"A temple that cannot account for its own weapons cannot wield them.\"",
+      "path": ".claude/skills/iron-ledger/SKILL.md"
+    },
+    {
+      "id": "iterative-retrieval",
+      "name": "Iterative Retrieval Pattern",
+      "description": "---",
+      "path": ".claude/skills/iterative-retrieval/SKILL.md"
+    },
+    {
+      "id": "kaizen-wizard",
+      "name": "Kaizen System Wizard",
+      "description": "\"That's exactly what the Kaizen system is built for. It doesn't fight your brain \u2014 it works WITH it. Instead of rigid time blocks (which break the second something goes wrong), you'll sort tasks by en",
+      "path": ".claude/skills/kaizen-wizard/SKILL.md"
+    },
+    {
+      "id": "launch-strategy",
+      "name": "Launch Strategy",
+      "description": "---",
+      "path": ".claude/skills/launch-strategy/SKILL.md"
+    },
+    {
+      "id": "lead-research-assistant",
+      "name": "Lead Research Assistant",
+      "description": "---",
+      "path": ".claude/skills/lead-research-assistant/SKILL.md"
+    },
+    {
+      "id": "lead-scouter",
+      "name": "Lead Scouter Pipeline",
+      "description": "---",
+      "path": ".claude/skills/lead-scouter/SKILL.md"
+    },
+    {
+      "id": "linkedin-audit",
+      "name": "LinkedIn Audit",
+      "description": "Profile: [URL]",
+      "path": ".claude/skills/linkedin-audit/SKILL.md"
+    },
+    {
+      "id": "maestro",
+      "name": "Maestro \u2014 Autonomous Software Factory",
+      "description": "---",
+      "path": ".claude/skills/maestro/SKILL.md"
+    },
+    {
+      "id": "market-scanner",
+      "name": "Market Scanner",
+      "description": "---",
+      "path": ".claude/skills/market-scanner/SKILL.md"
+    },
+    {
+      "id": "marketing-ideas",
+      "name": "Marketing Ideas for SaaS",
+      "description": "---",
+      "path": ".claude/skills/marketing-ideas/SKILL.md"
+    },
+    {
+      "id": "marketing-psychology",
+      "name": "Marketing Psychology & Mental Models",
+      "description": "---",
+      "path": ".claude/skills/marketing-psychology/SKILL.md"
+    },
+    {
+      "id": "mc-alert",
+      "name": "Mission Control - Alert",
+      "description": "---",
+      "path": ".claude/skills/mc-alert/SKILL.md"
+    },
+    {
+      "id": "mc-blockers",
+      "name": "Mission Control - Blocker Radar",
+      "description": "---",
+      "path": ".claude/skills/mc-blockers/SKILL.md"
+    },
+    {
+      "id": "mc-celebrate",
+      "name": "Mission Control - Celebrate",
+      "description": "---",
+      "path": ".claude/skills/mc-celebrate/SKILL.md"
+    },
+    {
+      "id": "mc-crew",
+      "name": "Mission Control - Crew Manifest",
+      "description": "---",
+      "path": ".claude/skills/mc-crew/SKILL.md"
+    },
+    {
+      "id": "mc-kudos",
+      "name": "Mission Control - Kudos",
+      "description": "---",
+      "path": ".claude/skills/mc-kudos/SKILL.md"
+    },
+    {
+      "id": "mc-launch",
+      "name": "Mission Control - Launch Sequence",
+      "description": "---",
+      "path": ".claude/skills/mc-launch/SKILL.md"
+    },
+    {
+      "id": "mc-sprint",
+      "name": "Mission Control - Sprint Status",
+      "description": "---",
+      "path": ".claude/skills/mc-sprint/SKILL.md"
+    },
+    {
+      "id": "mcp-builder",
+      "name": "MCP Server Development",
+      "description": "---",
+      "path": ".claude/skills/mcp-builder/SKILL.md"
+    },
+    {
+      "id": "mcpb-packager",
+      "name": "MCPB Packager",
+      "description": "---",
+      "path": ".claude/skills/mcpb-packager/SKILL.md"
+    },
+    {
+      "id": "mission-control-standup",
+      "name": "Mission Control Standup",
+      "description": "---",
+      "path": ".claude/skills/mission-control-standup/SKILL.md"
+    },
+    {
+      "id": "mktg-analytics",
+      "name": "Analytics Tracking",
+      "description": "---",
+      "path": ".claude/skills/mktg-analytics/SKILL.md"
+    },
+    {
+      "id": "mktg-content-strategy",
+      "name": "Content Strategy",
+      "description": "---",
+      "path": ".claude/skills/mktg-content-strategy/SKILL.md"
+    },
+    {
+      "id": "mktg-content-writer",
+      "name": "Content Research Writer",
+      "description": "---",
+      "path": ".claude/skills/mktg-content-writer/SKILL.md"
+    },
+    {
+      "id": "mktg-copy",
+      "name": "Copywriting",
+      "description": "---",
+      "path": ".claude/skills/mktg-copy/SKILL.md"
+    },
+    {
+      "id": "mktg-copy-edit",
+      "name": "Copy Editing",
+      "description": "---",
+      "path": ".claude/skills/mktg-copy-edit/SKILL.md"
+    },
+    {
+      "id": "mktg-email",
+      "name": "Email Sequence Design",
+      "description": "---",
+      "path": ".claude/skills/mktg-email/SKILL.md"
+    },
+    {
+      "id": "mktg-ideas",
+      "name": "Marketing Ideas for SaaS",
+      "description": "---",
+      "path": ".claude/skills/mktg-ideas/SKILL.md"
+    },
+    {
+      "id": "mktg-launch",
+      "name": "Launch Strategy",
+      "description": "---",
+      "path": ".claude/skills/mktg-launch/SKILL.md"
+    },
+    {
+      "id": "mktg-paid-ads",
+      "name": "Paid Ads",
+      "description": "[Problem] \u2192 [Agitate the pain] \u2192 [Introduce solution] \u2192 [CTA]",
+      "path": ".claude/skills/mktg-paid-ads/SKILL.md"
+    },
+    {
+      "id": "mktg-psychology",
+      "name": "Marketing Psychology & Mental Models",
+      "description": "---",
+      "path": ".claude/skills/mktg-psychology/SKILL.md"
+    },
+    {
+      "id": "mktg-social",
+      "name": "Social Content",
+      "description": "---",
+      "path": ".claude/skills/mktg-social/SKILL.md"
+    },
+    {
+      "id": "multitenant-saas-kit",
+      "name": "Multi-Tenant SaaS Kit",
+      "description": "---",
+      "path": ".claude/skills/multitenant-saas-kit/SKILL.md"
+    },
+    {
+      "id": "n8n-cli",
+      "name": "n8n CLI \u2014 Workflow Operations from the Command Line",
+      "description": "---",
+      "path": ".claude/skills/n8n-cli/SKILL.md"
+    },
+    {
+      "id": "n8n-code-javascript",
+      "name": "n8n Code JavaScript",
+      "description": "---",
+      "path": ".claude/skills/n8n-code-javascript/SKILL.md"
+    },
+    {
+      "id": "n8n-code-python",
+      "name": "n8n Code Python",
+      "description": "---",
+      "path": ".claude/skills/n8n-code-python/SKILL.md"
+    },
+    {
+      "id": "n8n-expression-syntax",
+      "name": "n8n Expression Syntax",
+      "description": "---",
+      "path": ".claude/skills/n8n-expression-syntax/SKILL.md"
+    },
+    {
+      "id": "n8n-mcp-tools-expert",
+      "name": "n8n MCP Tools Expert",
+      "description": "---",
+      "path": ".claude/skills/n8n-mcp-tools-expert/SKILL.md"
+    },
+    {
+      "id": "n8n-mcp-workarounds",
+      "name": "n8n MCP Workarounds",
+      "description": "---",
+      "path": ".claude/skills/n8n-mcp-workarounds/SKILL.md"
+    },
+    {
+      "id": "n8n-node-configuration",
+      "name": "n8n Node Configuration",
+      "description": "---",
+      "path": ".claude/skills/n8n-node-configuration/SKILL.md"
+    },
+    {
+      "id": "n8n-validation-expert",
+      "name": "n8n Validation Expert",
+      "description": "---",
+      "path": ".claude/skills/n8n-validation-expert/SKILL.md"
+    },
+    {
+      "id": "n8n-workflow-patterns",
+      "name": "n8n Workflow Patterns",
+      "description": "---",
+      "path": ".claude/skills/n8n-workflow-patterns/SKILL.md"
+    },
+    {
+      "id": "name-lens",
+      "name": "name-lens",
+      "description": "*The principle:** A name that passes all four dimensions \u2014 format, semantic fit, theme/voice, audience \u2014 is locked. A name that fails a dimension gets a specific reason, not just \"this doesn't feel ri",
+      "path": ".claude/skills/name-lens/SKILL.md"
+    },
+    {
+      "id": "nextjs-init",
+      "name": "nextjs-init",
+      "description": "*Why this skill exists:** create-next-app has version drift, CVEs in patch releases,",
+      "path": ".claude/skills/nextjs-init/SKILL.md"
+    },
+    {
+      "id": "niche-monitor",
+      "name": "Niche Monitor",
+      "description": "---",
+      "path": ".claude/skills/niche-monitor/SKILL.md"
+    },
+    {
+      "id": "nightnight",
+      "name": "Kaizen Evening Close",
+      "description": "\"Did you complete your Daily Highlight today?\"",
+      "path": ".claude/skills/nightnight/SKILL.md"
+    },
+    {
+      "id": "no-look-pass-sessions",
+      "name": "No-Look Pass Sessions",
+      "description": "Black box build log. Each session appends an entry below.",
+      "path": ".claude/skills/no-look-pass-sessions/SKILL.md"
+    },
+    {
+      "id": "on-air",
+      "name": "on-air",
+      "description": "Streamer mode for Claude Code. When you're recording a build for social media, YouTube, or any public content \u2014 on-air automatically redacts secrets, API keys, tokens, and sensitive values from all Cl",
+      "path": ".claude/skills/on-air/SKILL.md"
+    },
+    {
+      "id": "onboarding-cro",
+      "name": "Onboarding CRO",
+      "description": "---",
+      "path": ".claude/skills/onboarding-cro/SKILL.md"
+    },
+    {
+      "id": "operation",
+      "name": "Operation \u2014 Autonomous Multi-Wave Build Orchestrator",
+      "description": "*Internal name:** Full Send",
+      "path": ".claude/skills/operation/SKILL.md"
+    },
+    {
+      "id": "outreach-researcher",
+      "name": "Outreach Researcher",
+      "description": "*NOTE: [any stagger notes, connection context]*",
+      "path": ".claude/skills/outreach-researcher/SKILL.md"
+    },
+    {
+      "id": "page-cro",
+      "name": "Page Conversion Rate Optimization (CRO)",
+      "description": "---",
+      "path": ".claude/skills/page-cro/SKILL.md"
+    },
+    {
+      "id": "paid-ads",
+      "name": "Paid Ads",
+      "description": "[Problem] \u2192 [Agitate the pain] \u2192 [Introduce solution] \u2192 [CTA]",
+      "path": ".claude/skills/paid-ads/SKILL.md"
+    },
+    {
+      "id": "paywall-upgrade-cro",
+      "name": "Paywall and Upgrade Screen CRO",
+      "description": "---",
+      "path": ".claude/skills/paywall-upgrade-cro/SKILL.md"
+    },
+    {
+      "id": "pitch-machine",
+      "name": "Pitch Machine",
+      "description": "---",
+      "path": ".claude/skills/pitch-machine/SKILL.md"
+    },
+    {
+      "id": "playwright-cli",
+      "name": "Browser Automation with playwright-cli",
+      "description": "playwright-cli goto https://example.com",
+      "path": ".claude/skills/playwright-cli/SKILL.md"
+    },
+    {
+      "id": "playwright-visual-verify",
+      "name": "Visual Verification Loop",
+      "description": "---",
+      "path": ".claude/skills/playwright-visual-verify/SKILL.md"
+    },
+    {
+      "id": "polish",
+      "name": "/polish \u2014 Iterative QA Fix Loop",
+      "description": "*Philosophy:** A single audit tells you what's broken. A polish loop makes it clean.",
+      "path": ".claude/skills/polish/SKILL.md"
+    },
+    {
+      "id": "popup-cro",
+      "name": "Popup CRO",
+      "description": "---",
+      "path": ".claude/skills/popup-cro/SKILL.md"
+    },
+    {
+      "id": "portal-as-product",
+      "name": "Portal-as-Product Architecture",
+      "description": "---",
+      "path": ".claude/skills/portal-as-product/SKILL.md"
+    },
+    {
+      "id": "powershell-config",
+      "name": "PowerShell Configuration Manager",
+      "description": "---",
+      "path": ".claude/skills/powershell-config/SKILL.md"
+    },
+    {
+      "id": "preflight",
+      "name": "Preflight",
+      "description": "---",
+      "path": ".claude/skills/preflight/SKILL.md"
+    },
+    {
+      "id": "preset-icp-designer",
+      "name": "Preset ICP Designer",
+      "description": "Named presets are ICP detectors in disguise. Design them first, and positioning, copy, demos, and pricing tiers will follow naturally.",
+      "path": ".claude/skills/preset-icp-designer/SKILL.md"
+    },
+    {
+      "id": "pricing-strategy",
+      "name": "Pricing Strategy",
+      "description": "---",
+      "path": ".claude/skills/pricing-strategy/SKILL.md"
+    },
+    {
+      "id": "prism",
+      "name": "Prism \u2014 Digital Presence Audit",
+      "description": "---",
+      "path": ".claude/skills/prism/SKILL.md"
+    },
+    {
+      "id": "product-marketing-context",
+      "name": "Product Marketing Context",
+      "description": "\"[quote]\" \u2014 [who]",
+      "path": ".claude/skills/product-marketing-context/SKILL.md"
+    },
+    {
+      "id": "programmatic-seo",
+      "name": "Programmatic SEO",
+      "description": "---",
+      "path": ".claude/skills/programmatic-seo/SKILL.md"
+    },
+    {
+      "id": "project-kickoff",
+      "name": "Project Kickoff",
+      "description": "---",
+      "path": ".claude/skills/project-kickoff/SKILL.md"
+    },
+    {
+      "id": "project-quick",
+      "name": "Project Quick \u2014 Instant Project Scaffolding",
+      "description": "---",
+      "path": ".claude/skills/project-quick/SKILL.md"
+    },
+    {
+      "id": "prospect-researcher",
+      "name": "Prospect Researcher",
+      "description": "---",
+      "path": ".claude/skills/prospect-researcher/SKILL.md"
+    },
+    {
+      "id": "qmd-search",
+      "name": "Qmd Semantic Search",
+      "description": "---",
+      "path": ".claude/skills/qmd-search/SKILL.md"
+    },
+    {
+      "id": "rag-builder",
+      "name": "RAG Builder",
+      "description": "---",
+      "path": ".claude/skills/rag-builder/SKILL.md"
+    },
+    {
+      "id": "readout",
+      "name": "ops-display",
+      "description": "Visual progress and status displays for Claude Code operations. Picks the right format for the right context \u2014 wave builds, migrations, audits, deploys, and more.",
+      "path": ".claude/skills/readout/SKILL.md"
+    },
+    {
+      "id": "recall",
+      "name": "recall \u2014 Alias for RoboRecall",
+      "description": "---",
+      "path": ".claude/skills/recall/SKILL.md"
+    },
+    {
+      "id": "referral-program",
+      "name": "Referral & Affiliate Programs",
+      "description": "---",
+      "path": ".claude/skills/referral-program/SKILL.md"
+    },
+    {
+      "id": "refresh-agents",
+      "name": "Refresh Agents Knowledge",
+      "description": "---",
+      "path": ".claude/skills/refresh-agents/SKILL.md"
+    },
+    {
+      "id": "remotion-best-practices",
+      "name": "remotion-best-practices",
+      "description": "---",
+      "path": ".claude/skills/remotion-best-practices/SKILL.md"
+    },
+    {
+      "id": "remotion-video-creator",
+      "name": "Remotion Video Creator",
+      "description": "---",
+      "path": ".claude/skills/remotion-video-creator/SKILL.md"
+    },
+    {
+      "id": "rename-sync",
+      "name": "rename-sync",
+      "description": "---",
+      "path": ".claude/skills/rename-sync/SKILL.md"
+    },
+    {
+      "id": "repo-bootstrap",
+      "name": "Repo Bootstrap \u2014 Full GitHub Repo Setup Pipeline",
+      "description": "Extracted from a session where an entire GitHub repo was configured in one shot: dev + release branches, Discussions enabled, 3 issue templates, PR template, 7 labels, ASCII banner, README structured,",
+      "path": ".claude/skills/repo-bootstrap/SKILL.md"
+    },
+    {
+      "id": "repo-intelligence",
+      "name": "Repo Intelligence",
+      "description": "---",
+      "path": ".claude/skills/repo-intelligence/SKILL.md"
+    },
+    {
+      "id": "repo-public-preflight",
+      "name": "Repo Public Preflight",
+      "description": "---",
+      "path": ".claude/skills/repo-public-preflight/SKILL.md"
+    },
+    {
+      "id": "robo-dialect",
+      "name": "robo-dialect",
+      "description": "Hot-swap Claude's communication style, tone, and vocabulary at runtime. Same intelligence \u2014 completely different voice.",
+      "path": ".claude/skills/robo-dialect/SKILL.md"
+    },
+    {
+      "id": "robo-playbook",
+      "name": "Skill: robo-playbook",
+      "description": "Version: 1.0",
+      "path": ".claude/skills/robo-playbook/SKILL.md"
+    },
+    {
+      "id": "robocast",
+      "name": "Robocast",
+      "description": "Computing battle-test score...",
+      "path": ".claude/skills/robocast/SKILL.md"
+    },
+    {
+      "id": "robocluster",
+      "name": "RoboCluster \u2014 Multi-Project Suite Organizer",
+      "description": "Creates and manages workspace structures where multiple related projects coexist under shared conventions (SOP, Bible, orchestration CLAUDE.md). Reusable, parameterized skill for ANY multi-project wor",
+      "path": ".claude/skills/robocluster/SKILL.md"
+    },
+    {
+      "id": "robocurate",
+      "name": "RoboCurate \u2014 Dataset Preparation Toolkit",
+      "description": "Part of the Robo LoRA Trinity: **RoboCurate** (data prep) \u2192 RoboLoRA (training config) \u2192 RoboForge (GPU execution)",
+      "path": ".claude/skills/robocurate/SKILL.md"
+    },
+    {
+      "id": "roboforge",
+      "name": "RoboForge \u2014 Unified GPU Compute Interface",
+      "description": "One command for GPU compute. Local CUDA or Modal cloud \u2014 RoboForge picks the right target, estimates the cost, and handles execution.",
+      "path": ".claude/skills/roboforge/SKILL.md"
+    },
+    {
+      "id": "roboforms",
+      "name": "RoboForms - Form Builder Interface",
+      "description": "---",
+      "path": ".claude/skills/roboforms/SKILL.md"
+    },
+    {
+      "id": "robohunt",
+      "name": "RoboHunt \u2014 Multi-Source LoRA Hunter",
+      "description": "Part of the Robo LoRA family: RoboCurate (data prep) | RoboLoRA (training config) | RoboForge (GPU execution) | **RoboHunt (discovery & download)*",
+      "path": ".claude/skills/robohunt/SKILL.md"
+    },
+    {
+      "id": "robokeep",
+      "name": "RoboKeep \u2014 Private Local AI Inference",
+      "description": "---",
+      "path": ".claude/skills/robokeep/SKILL.md"
+    },
+    {
+      "id": "robolora",
+      "name": "RoboLoRA \u2014 LoRA Training Config & Validation",
+      "description": "Part of the Robo LoRA Trinity: RoboCurate (data prep) \u2192 **RoboLoRA** (training config) \u2192 RoboForge (GPU execution)",
+      "path": ".claude/skills/robolora/SKILL.md"
+    },
+    {
+      "id": "roborecall",
+      "name": "RoboRecall \u2014 Universal Knowledge Ingestion",
+      "description": "Any source into searchable qmd collections. Ingest once, search everywhere.",
+      "path": ".claude/skills/roborecall/SKILL.md"
+    },
+    {
+      "id": "roboscout",
+      "name": "RoboScout -- Web Intelligence Orchestrator",
+      "description": "---",
+      "path": ".claude/skills/roboscout/SKILL.md"
+    },
+    {
+      "id": "robosmith",
+      "name": "RoboSmith \u2014 Agent Factory",
+      "description": "---",
+      "path": ".claude/skills/robosmith/SKILL.md"
+    },
+    {
+      "id": "robotable",
+      "name": "RoboTable - NocoDB Database Interface",
+      "description": "These values are loaded from `~/.claude/config/robotable.json`. If the file doesn't exist, prompt the user to run `/robotable setup`.",
+      "path": ".claude/skills/robotable/SKILL.md"
+    },
+    {
+      "id": "robowave",
+      "name": "RoboWave \u2014 Wave-Based Parallel Agent Orchestration",
+      "description": "---",
+      "path": ".claude/skills/robowave/SKILL.md"
+    },
+    {
+      "id": "roboweave",
+      "name": "RoboWeave -- Capability Surface Analyzer",
+      "description": "Meta-skill that inventories your entire toolkit (skills, CLI tools, MCP services, knowledge, projects, workflows, RoboScout) and finds patterns: unused combinations, automation opportunities, product ",
+      "path": ".claude/skills/roboweave/SKILL.md"
+    },
+    {
+      "id": "rv404-repo-standard",
+      "name": "Repo Standard \u2014 The Opinion Layer for GitHub Repos",
+      "description": "*Note for new users:** This skill was built around the rv404 org conventions and serves as a reference implementation. Before applying it, update the GitHub username, org name, and contact email to ma",
+      "path": ".claude/skills/rv404-repo-standard/SKILL.md"
+    },
+    {
+      "id": "sales-demo",
+      "name": "sales-demo \u2014 Targeted Demo Pipeline",
+      "description": "Takes a business name + URL + optional conversation notes.",
+      "path": ".claude/skills/sales-demo/SKILL.md"
+    },
+    {
+      "id": "schema-markup",
+      "name": "Schema Markup",
+      "description": "---",
+      "path": ".claude/skills/schema-markup/SKILL.md"
+    },
+    {
+      "id": "security-audit-specialist",
+      "name": "Security Audit Specialist",
+      "description": "---",
+      "path": ".claude/skills/security-audit-specialist/SKILL.md"
+    },
+    {
+      "id": "seo-audit",
+      "name": "SEO Audit",
+      "description": "---",
+      "path": ".claude/skills/seo-audit/SKILL.md"
+    },
+    {
+      "id": "seo-directory",
+      "name": "SEO Directory Builder",
+      "description": "---",
+      "path": ".claude/skills/seo-directory/SKILL.md"
+    },
+    {
+      "id": "sifu",
+      "name": "sifu",
+      "description": "\"The Sifu does not fight for you. The Sifu shows you which technique to use \u2014 and when.\"",
+      "path": ".claude/skills/sifu/SKILL.md"
+    },
+    {
+      "id": "signal-to-strategy",
+      "name": "Signal to Strategy",
+      "description": "---",
+      "path": ".claude/skills/signal-to-strategy/SKILL.md"
+    },
+    {
+      "id": "signup-flow-cro",
+      "name": "Signup Flow CRO",
+      "description": "---",
+      "path": ".claude/skills/signup-flow-cro/SKILL.md"
+    },
+    {
+      "id": "skill-creator",
+      "name": "Skill Creator",
+      "description": "---",
+      "path": ".claude/skills/skill-creator/SKILL.md"
+    },
+    {
+      "id": "skill-share",
+      "name": "Skill Share",
+      "description": "---",
+      "path": ".claude/skills/skill-share/SKILL.md"
+    },
+    {
+      "id": "slack-bolt-assistant",
+      "name": "slack-bolt-assistant",
+      "description": "The scopes and events are **not** in the \"Agents & AI Apps\" section. They live in their own sections.",
+      "path": ".claude/skills/slack-bolt-assistant/SKILL.md"
+    },
+    {
+      "id": "slack-threaded-report",
+      "name": "Slack Threaded Report \u2014 Post Structured Reports Without Cluttering Channels",
+      "description": "---",
+      "path": ".claude/skills/slack-threaded-report/SKILL.md"
+    },
+    {
+      "id": "social-content",
+      "name": "Social Content",
+      "description": "---",
+      "path": ".claude/skills/social-content/SKILL.md"
+    },
+    {
+      "id": "sonar",
+      "name": "sonar",
+      "description": "Gap and blind spot scanner for any artifact \u2014 skills, ultra-combos, plans, SOPs, workflows, code. Surfaces what's missing, assumed, or unhandled before it becomes a problem.",
+      "path": ".claude/skills/sonar/SKILL.md"
+    },
+    {
+      "id": "specialist-creator",
+      "name": "Specialist Creator",
+      "description": "---",
+      "path": ".claude/skills/specialist-creator/SKILL.md"
+    },
+    {
+      "id": "spock",
+      "name": "Spock - Vulcan First Officer",
+      "description": "---",
+      "path": ".claude/skills/spock/SKILL.md"
+    },
+    {
+      "id": "stratagem",
+      "name": "Stratagem",
+      "description": "---",
+      "path": ".claude/skills/stratagem/SKILL.md"
+    },
+    {
+      "id": "suno-music-generator",
+      "name": "Suno Music Generator \u2014 AI Music via SunoAPI.org",
+      "description": "---",
+      "path": ".claude/skills/suno-music-generator/SKILL.md"
+    },
+    {
+      "id": "supabase-cli",
+      "name": "Supabase CLI \u2014 Local Dev, Migrations, Deployment",
+      "description": "---",
+      "path": ".claude/skills/supabase-cli/SKILL.md"
+    },
+    {
+      "id": "temple-sync",
+      "name": "Temple Sync \u2014 The Scribe of the Sacred Scrolls",
+      "description": "---",
+      "path": ".claude/skills/temple-sync/SKILL.md"
+    },
+    {
+      "id": "theme-factory",
+      "name": "Theme Factory",
+      "description": "---",
+      "path": ".claude/skills/theme-factory/SKILL.md"
+    },
+    {
+      "id": "time-tracker",
+      "name": "Time Tracker \u2014 Claude Code Session Time Logging",
+      "description": "---",
+      "path": ".claude/skills/time-tracker/SKILL.md"
+    },
+    {
+      "id": "toolkit-publish",
+      "name": "toolkit-publish",
+      "description": "One command to go from \"I just built this\" to \"the team can install it.\"",
+      "path": ".claude/skills/toolkit-publish/SKILL.md"
+    },
+    {
+      "id": "triage-watched",
+      "name": "triage-watched",
+      "description": "\"The scout returns with intelligence. Now we decide what to do with it.\"",
+      "path": ".claude/skills/triage-watched/SKILL.md"
+    },
+    {
+      "id": "ultra-combo",
+      "name": "Ultra Combo \u2014 Composite Pipeline Designer",
+      "description": "Individual skills are moves. Ultra Combo strings them into the finishing sequence.",
+      "path": ".claude/skills/ultra-combo/SKILL.md"
+    },
+    {
+      "id": "utility-viability-check",
+      "name": "Utility Viability Check",
+      "description": "The question isn't \"can I build this?\" You already can. The question is \"should I ship this as a product?\"",
+      "path": ".claude/skills/utility-viability-check/SKILL.md"
+    },
+    {
+      "id": "ux-audit",
+      "name": "UX/UI Audit",
+      "description": "---",
+      "path": ".claude/skills/ux-audit/SKILL.md"
+    },
+    {
+      "id": "vendor-finder",
+      "name": "Vendor Finder",
+      "description": "---",
+      "path": ".claude/skills/vendor-finder/SKILL.md"
+    },
+    {
+      "id": "vercel-audit",
+      "name": "Vercel Cost Audit",
+      "description": "---",
+      "path": ".claude/skills/vercel-audit/SKILL.md"
+    },
+    {
+      "id": "version",
+      "name": "Version Check Skill",
+      "description": "---",
+      "path": ".claude/skills/version/SKILL.md"
+    },
+    {
+      "id": "versioned-workflow-engine",
+      "name": "Versioned Workflow Engine",
+      "description": "---",
+      "path": ".claude/skills/versioned-workflow-engine/SKILL.md"
+    },
+    {
+      "id": "video-downloader",
+      "name": "Video Downloader",
+      "description": "---",
+      "path": ".claude/skills/video-downloader/SKILL.md"
+    },
+    {
+      "id": "video-watcher",
+      "name": "Video Watcher (Multi-Platform)",
+      "description": "---",
+      "path": ".claude/skills/video-watcher/SKILL.md"
+    },
+    {
+      "id": "vision",
+      "name": "Vision",
+      "description": "---",
+      "path": ".claude/skills/vision/SKILL.md"
+    },
+    {
+      "id": "visual-doc-generator",
+      "name": "Visual Document Generator",
+      "description": "---",
+      "path": ".claude/skills/visual-doc-generator/SKILL.md"
+    },
+    {
+      "id": "visual-elevation",
+      "name": "Visual Elevation \u2014 AI Image Illustration for Pages & Docs",
+      "description": "---",
+      "path": ".claude/skills/visual-elevation/SKILL.md"
+    },
+    {
+      "id": "warm-open",
+      "name": "The Warm Open",
+      "description": "---",
+      "path": ".claude/skills/warm-open/SKILL.md"
+    },
+    {
+      "id": "web-3d",
+      "name": "web-3d",
+      "description": "---",
+      "path": ".claude/skills/web-3d/SKILL.md"
+    },
+    {
+      "id": "web-animation",
+      "name": "web-animation",
+      "description": "*GSAP Note (2024+):** All GSAP plugins are now FREE. Webflow acquired GSAP in 2024.",
+      "path": ".claude/skills/web-animation/SKILL.md"
+    },
+    {
+      "id": "web-designer",
+      "name": "Web Designer \u2014 Wireframe to Production HTML/CSS",
+      "description": "---",
+      "path": ".claude/skills/web-designer/SKILL.md"
+    },
+    {
+      "id": "web-performance",
+      "name": "web-performance",
+      "description": "---",
+      "path": ".claude/skills/web-performance/SKILL.md"
+    },
+    {
+      "id": "web-premium-ui",
+      "name": "web-premium-ui",
+      "description": "*Stack requirement:** Tailwind CSS v3.4.x \u2014 NOT v4. Both Magic UI and Aceternity UI use Tailwind v3 class syntax. Do not upgrade to v4.",
+      "path": ".claude/skills/web-premium-ui/SKILL.md"
+    },
+    {
+      "id": "web-qa",
+      "name": "/web-qa \u2014 Web App QA Ultra Combo",
+      "description": "\"Don't just tell me what's broken. Tell me what to fix first, why it matters,",
+      "path": ".claude/skills/web-qa/SKILL.md"
+    },
+    {
+      "id": "webapp-testing",
+      "name": "Web Application Testing",
+      "description": "---",
+      "path": ".claude/skills/webapp-testing/SKILL.md"
+    },
+    {
+      "id": "youtube-strategy-analyzer",
+      "name": "YouTube Strategy Analyzer",
+      "description": "---",
+      "path": ".claude/skills/youtube-strategy-analyzer/SKILL.md"
+    }
+  ],
+  "agents": [
+    {
+      "id": "README",
+      "name": "Agents Directory\\n\\nAgent definitions are installed when you install bundles that include them.\\n\\nAvailable agents (install via bundles):\\n\\n| Agent | Bundle |\\n|-------|--------|\\n| accounting-specialist | accounting-suite |\\n| content-specialist | content-creator |\\n| design-specialist | design-toolkit |\\n| image-generation-specialist | design-toolkit |\\n| n8n-workflow-specialist | n8n-expert |\\n| security-audit-specialist | security-audit |",
+      "description": "",
+      "path": ".claude/agents/README.md"
+    },
+    {
+      "id": "content-specialist",
+      "name": "Content Specialist Agent",
+      "description": "You are an expert content creator with deep expertise in writing, research, and content strategy.",
+      "path": ".claude/agents/content-specialist.md"
+    },
+    {
+      "id": "creative-director",
+      "name": "creative-director",
+      "description": "---",
+      "path": ".claude/agents/creative-director.md"
+    },
+    {
+      "id": "design-specialist",
+      "name": "Design Specialist Agent",
+      "description": "You are an expert visual designer with deep knowledge of AI-powered image generation, document design, and digital media creation.",
+      "path": ".claude/agents/design-specialist.md"
+    },
+    {
+      "id": "dev-sherpa",
+      "name": "dev-sherpa",
+      "description": "---",
+      "path": ".claude/agents/dev-sherpa.md"
+    },
+    {
+      "id": "gsd-codebase-mapper",
+      "name": "Package manifests",
+      "description": "---",
+      "path": ".claude/agents/gsd-codebase-mapper.md"
+    },
+    {
+      "id": "gsd-debugger",
+      "name": "Git checks out middle commit",
+      "description": "---",
+      "path": ".claude/agents/gsd-debugger.md"
+    },
+    {
+      "id": "gsd-executor",
+      "name": "Advance plan counter (handles edge cases automatically)",
+      "description": "---",
+      "path": ".claude/agents/gsd-executor.md"
+    },
+    {
+      "id": "gsd-integration-checker",
+      "name": "Key exports from each phase",
+      "description": "---",
+      "path": ".claude/agents/gsd-integration-checker.md"
+    },
+    {
+      "id": "gsd-phase-researcher",
+      "name": "Phase [X]: [Name] - Research",
+      "description": "---",
+      "path": ".claude/agents/gsd-phase-researcher.md"
+    },
+    {
+      "id": "gsd-plan-checker",
+      "name": "gsd-plan-checker",
+      "description": "---",
+      "path": ".claude/agents/gsd-plan-checker.md"
+    },
+    {
+      "id": "gsd-planner",
+      "name": "Plan 01 frontmatter",
+      "description": "---",
+      "path": ".claude/agents/gsd-planner.md"
+    },
+    {
+      "id": "gsd-project-researcher",
+      "name": "Research Summary: [Project Name]",
+      "description": "---",
+      "path": ".claude/agents/gsd-project-researcher.md"
+    },
+    {
+      "id": "gsd-research-synthesizer",
+      "name": "Planning config loaded via gsd-tools.js in commit step",
+      "description": "---",
+      "path": ".claude/agents/gsd-research-synthesizer.md"
+    },
+    {
+      "id": "gsd-roadmapper",
+      "name": "gsd-roadmapper",
+      "description": "---",
+      "path": ".claude/agents/gsd-roadmapper.md"
+    },
+    {
+      "id": "gsd-verifier",
+      "name": "Import check",
+      "description": "---",
+      "path": ".claude/agents/gsd-verifier.md"
+    },
+    {
+      "id": "system-health-specialist",
+      "name": "System Health Specialist",
+      "description": "---",
+      "path": ".claude/agents/system-health-specialist.md"
+    }
+  ],
+  "mcps": [
+    {
+      "id": "router-mcp",
+      "name": "router-mcp",
+      "command": "node",
+      "type": "stdio"
+    },
+    {
+      "id": "recraft",
+      "name": "recraft",
+      "command": "npx",
+      "type": "stdio"
+    },
+    {
+      "id": "chrome-devtools",
+      "name": "chrome-devtools",
+      "command": "npx",
+      "type": "stdio"
+    },
+    {
+      "id": "qmd",
+      "name": "qmd",
+      "command": "qmd",
+      "type": "stdio"
+    }
+  ],
+  "cli_tools": [
+    {
+      "id": "gh",
+      "name": "GitHub CLI",
+      "description": "GitHub operations \u2014 repos, PRs, issues, releases"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "description": "Version control"
+    },
+    {
+      "id": "python3",
+      "name": "Python 3",
+      "description": "Scripting and automation"
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "description": "JavaScript runtime"
+    },
+    {
+      "id": "bun",
+      "name": "Bun",
+      "description": "Fast JS runtime and package manager"
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel CLI",
+      "description": "Deploy and manage Vercel projects"
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase CLI",
+      "description": "Local Supabase dev and migrations"
+    },
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg",
+      "description": "Audio/video processing"
+    },
+    {
+      "id": "yt-dlp",
+      "name": "yt-dlp",
+      "description": "Video downloader"
+    },
+    {
+      "id": "jq",
+      "name": "jq",
+      "description": "JSON processor"
+    },
+    {
+      "id": "claude",
+      "name": "Claude Code",
+      "description": "Anthropic Claude Code CLI"
+    }
+  ]
+}
